@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简介</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>个人简介</h1>
+            <p>欢迎访问我的个人网站</p>
+        </div>
+    </header>
+    
+    <main>
+        <section class="about">
+            <div class="container">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20portrait%20photo%20of%20a%20developer%20in%20business%20attire%2C%20clean%20background%2C%20corporate%20headshot%2C%20high%20quality%20photography&image_size=square" alt="个人头像" class="avatar">
+                <h2>关于我</h2>
+                <p>我是一名热爱编程的开发者，专注于前端技术。喜欢学习新技术，探索编程的乐趣。</p>
+                <p>技术栈：HTML5、CSS3、JavaScript、React</p>
+            </div>
+        </section>
+        
+        <section class="skills">
+            <div class="container">
+                <h2>技能</h2>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <span>HTML5</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>CSS3</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>React</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="contact">
+            <div class="container">
+                <h2>联系我</h2>
+                <form id="contact-form">
+                    <input type="text" id="name" placeholder="您的姓名" required>
+                    <input type="email" id="email" placeholder="您的邮箱" required>
+                    <textarea id="message" placeholder="您的留言" required></textarea>
+                    <button type="submit">发送留言</button>
+                </form>
+                <div id="form-message"></div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 个人网站. 保留所有权利.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
